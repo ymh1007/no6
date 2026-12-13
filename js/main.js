@@ -184,7 +184,7 @@ import { OrbitControls } from "https://unpkg.com/three@0.108.0/examples/jsm/cont
             scene.add(backLight);
         }
 
-        gltfLoadFunc("../../images/iphone17.glb");
+        gltfLoadFunc("../images/iphone17.glb");
     };
 
     const init1 = () => {
@@ -226,7 +226,7 @@ import { OrbitControls } from "https://unpkg.com/three@0.108.0/examples/jsm/cont
             scene1.add(backLight);
         }
 
-        gltfLoadFunc1("../../images/iphone17.glb");
+        gltfLoadFunc1("../images/iphone17.glb");
     };
 
     if (window.innerWidth <= 375) {
