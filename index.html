@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Apple</title>
+	<link rel="icon" href="images/favicon.ico">
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+	<link rel="stylesheet" href="css/default.css">
+	<link rel="stylesheet" href="css/font.css">
+	<link rel="stylesheet" href="css/style.css">
+	<script
+	src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"
+	integrity="sha512-H6cPm97FAsgIKmlBA4s774vqoN24V5gSQL4yBTDOY2su2DeXZVhQPxFK4P6GPdnZqM9fg1G3cMv5wD7e6cFLZQ=="
+	crossorigin="anonymous"
+	referrerpolicy="no-referrer"
+></script>
+<script src="js/main.js" type="module" defer></script>
+</head>
+<body class="before-load">
+    <div class="wrap">
+        <header class="header"></header>
+		<div class="loading">
+			<div class="spinner">
+				<div class="spinner-ring"></div>
+				<div class="percent">0%</div>
+			</div>
+		</div>
+		<div id="canvasWrap"></div>
+        <section id="scroll-section-0">
+			<div class="iphone-wrap">
+				<div class="main-top">
+					<span><svg height="28" viewBox="0 0 14 28" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"></path></svg></span>
+					<span>iPhone 17 Pro</span>
+				</div>
+				<div class="main-title">
+					<picture>
+						<source media="(max-width: 480px)" srcset="./images/iphone_m.png">
+						<img src="./images/iphone.png" alt="iphone17 pro">
+					</picture>
+				</div>
+				<div class="detail-wrap">
+					<div class="sub-text">디자인</div>
+					<div class="sub-title">Unibody 외장.<br>도약을 위한 탄탄한 기반.</div>
+					<div class="sub-text1">새롭게 선보이는 iPhone 17 Pro와 iPhone 17 Pro Max는 안팎으로 역대 최강의 iPhone 모델이 되도록 디자인되었습니다. 성능, 배터리 용량, 내구성을 극대화하는 열간 단조 알루미늄 Unibody 외장이 바로 새 디자인의 핵심이죠.</div>
+				</div>
+			</div>
+		</section>
+		<section id="scroll-section-1">
+			<div class="detail-wrap1">
+				<div class="sub-text">카메라 컨트롤</div>
+				<div class="sub-title">단 한 순간도<br>놓치지 않는 비결.</div>
+				<div class="sub-text1">사진 촬영, 동영상 녹화, 설정 조정 등을 즉시 실행.</div>
+				<div class="sub-detail">
+					<div>
+						<div><img src="./images/icon1.png" alt=""></div>
+						<div class="pin"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="scroll-section-2">
+			<div class="detail-wrap2">
+				<div class="sub-text">동작 버튼</div>
+				<div class="sub-title">즐겨 쓰는 기능을 위한<br>맞춤형 지름길.</div>
+				<div class="sub-text1">길게 눌러 ‘무음 모드’, ‘번역’, ‘단축어’ 등 원하는 동작 실행 가능.</div>
+				<div class="sub-detail1">
+					<div>
+						<div><img src="./images/icon2.png" alt=""></div>
+						<div class="pin"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="scroll-section-3">
+			<div class="sub-text2">Detailed View</div>
+			<div id="canvasWrap1"></div>
+			<div class="sub-text3">360° 뷰로 자유롭게 보실 수 있습니다.</div>
+			<div class="sub-icon">
+				<svg xmlns="http://www.w3.org/2000/svg" width="66.206" height="55.75" viewBox="0 0 66.206 55.75">
+					<g id="_360" data-name="360" transform="translate(-1172.5 -806.559)">
+						<path id="패스_28" data-name="패스 28" d="M297.816,550.736l3.669-1.386-.608-1.606-6.714,2.537,3.018,6.512,1.559-.721-1.721-3.711c2.957,1.332,4.618,2.848,4.618,4.262,0,2.007-3.282,4.16-8.778,5.761a94.878,94.878,0,0,1-45.028,0c-5.5-1.6-8.778-3.754-8.778-5.761,0-1.823,2.672-3.758,7.332-5.31l-.572-1.718c-5.607,1.867-8.57,4.3-8.57,7.028,0,2.985,3.487,5.578,10.083,7.5a96.631,96.631,0,0,0,46.041,0c6.6-1.921,10.083-4.514,10.083-7.5C303.447,554.428,301.509,552.411,297.816,550.736Z" transform="translate(935.259 268.441)" fill="#fff"></path>
+						<path id="패스_29" data-name="패스 29" d="M360.135,475.755h2.6a3.912,3.912,0,0,0,1.041,2.643,3.232,3.232,0,0,0,2.439,1.022,3.564,3.564,0,0,0,2.643-1.074,3.631,3.631,0,0,0,1.061-2.656,3.53,3.53,0,0,0-1.087-2.762,4.435,4.435,0,0,0-3.078-.982q-.277,0-.422.007c-.1,0-.18.007-.251.007v-2.6q.092,0,.218.007t.349.007a3.517,3.517,0,0,0,2.228-.6,2.163,2.163,0,0,0,.751-1.8,2.343,2.343,0,0,0-.633-1.681,2.093,2.093,0,0,0-1.582-.666,2.28,2.28,0,0,0-1.687.62,2.511,2.511,0,0,0-.672,1.727h-2.531a5.062,5.062,0,0,1,1.437-3.579,4.818,4.818,0,0,1,3.533-1.338,4.76,4.76,0,0,1,4.772,4.759,4.437,4.437,0,0,1-.448,2.056,4.211,4.211,0,0,1-1.41,1.529,4.73,4.73,0,0,1,2.366,1.938,5.944,5.944,0,0,1,.824,3.19,6.427,6.427,0,0,1-1.786,4.614,5.867,5.867,0,0,1-4.422,1.872,6.1,6.1,0,0,1-4.521-1.668A6.44,6.44,0,0,1,360.135,475.755Z" transform="translate(823.58 346.307)" fill="#fff"></path>
+						<path id="패스_30" data-name="패스 30" d="M532.888,466.248h3.058l-4.35,6.525a5.143,5.143,0,0,1,.778-.237,3.4,3.4,0,0,1,.712-.079,5.652,5.652,0,0,1,4.278,1.892,6.423,6.423,0,0,1,1.773,4.554,6.73,6.73,0,0,1-.244,1.786,7.846,7.846,0,0,1-.732,1.76,6.4,6.4,0,0,1-2.366,2.518,6.629,6.629,0,0,1-8.034-1.094,6.931,6.931,0,0,1-1.43-2.149,6.2,6.2,0,0,1-.508-2.439q0-2.478,2.86-6.736v-.013Zm-4.442,12.628a4.225,4.225,0,0,0,1.167,3.005,3.712,3.712,0,0,0,2.8,1.239,3.8,3.8,0,0,0,2.847-1.153,4.454,4.454,0,0,0,.02-5.886,3.7,3.7,0,0,0-2.788-1.147,3.925,3.925,0,0,0-2.867,1.167A3.769,3.769,0,0,0,528.446,478.876Z" transform="translate(673.011 342.5)" fill="#fff"></path>
+						<path id="패스_31" data-name="패스 31" d="M696.134,475.148v-5.668a10.77,10.77,0,0,1,.27-2.748,5.284,5.284,0,0,1,.89-1.786,6.4,6.4,0,0,1,2.346-1.931,7.357,7.357,0,0,1,6.215.046,6.428,6.428,0,0,1,2.379,2.07,5.286,5.286,0,0,1,.771,1.766,10.675,10.675,0,0,1,.244,2.478v5.853a11.239,11.239,0,0,1-.25,2.6,5.07,5.07,0,0,1-.791,1.78,6.213,6.213,0,0,1-2.359,1.977,7.107,7.107,0,0,1-3.151.7,7.021,7.021,0,0,1-3.058-.666,6.716,6.716,0,0,1-2.4-1.931,4.7,4.7,0,0,1-.844-1.8A11.659,11.659,0,0,1,696.134,475.148Zm2.861.488v.29a6.393,6.393,0,0,0,.105,1.364,2.3,2.3,0,0,0,.356.8,3.286,3.286,0,0,0,1.338,1.134,4.217,4.217,0,0,0,1.852.409,3.592,3.592,0,0,0,2.795-1.015,4.463,4.463,0,0,0,.923-3.085V469.1a9.055,9.055,0,0,0-.105-1.681,2.429,2.429,0,0,0-.356-.85,3.293,3.293,0,0,0-1.345-1.153,4.5,4.5,0,0,0-3.717-.026,3.308,3.308,0,0,0-1.331,1.1,2.45,2.45,0,0,0-.4.929,8.472,8.472,0,0,0-.119,1.654Z" transform="translate(518.242 346.043)" fill="#fff"></path>
+						<path id="패스_32" data-name="패스 32" d="M848.349,447.818a2.77,2.77,0,1,1,2.77-2.77A2.773,2.773,0,0,1,848.349,447.818Zm0-4.3a1.532,1.532,0,1,0,1.532,1.532A1.534,1.534,0,0,0,848.349,443.516Z" transform="translate(382.435 364.281)" fill="#fff"></path>
+						<path id="arrow-pointer-sharp-solid" d="M1.312,32,0,32.611V48.4l1.189,1.3L5.13,44.9l1.977,4.211L7.664,50.3l2.374-1.115L9.481,48,7.517,43.81h5.606l0-1.722Z" transform="translate(1199.5 812.008)" fill="#fff"></path>
+					</g>
+				</svg>
+			</div>
+		</section>
+        <footer class="footer"></footer>
+    </div>
+</body>
+</html>
