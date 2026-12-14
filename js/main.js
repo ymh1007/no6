@@ -235,6 +235,7 @@ import { OrbitControls } from "https://unpkg.com/three@0.108.0/examples/jsm/cont
 
     const gltfLoadFunc = (modelName) => {
         const gltfloader = new GLTFLoader();
+		const modelSize = 9.14 * 1024 * 1024;
         gltfloader.load(
             modelName,
             (object) => {
@@ -258,7 +259,7 @@ import { OrbitControls } from "https://unpkg.com/three@0.108.0/examples/jsm/cont
                 loading.style.display = "none";
             },
             (xhr) => {
-                const percent = (xhr.loaded / xhr.total) * 98;
+                const percent = (xhr.loaded / modelSize) * 98;
                 percentEl.innerText = `${Math.round(percent)}%`;
             },
             (error) => {
